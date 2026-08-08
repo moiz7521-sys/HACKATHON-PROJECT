@@ -1,0 +1,10 @@
+{
+  "name": "AI Fitness Coach & Posture Studio",
+  "description": "AI-powered fitness coaching platform with personalized workout generator, real-time posture analysis, AI fitness bot, user progress dashboard, and admin panel with prompt management.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
